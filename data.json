@@ -1,0 +1,17 @@
+[
+    {
+        "id": 1,
+        "name": "Shashi",
+        "role": "Developer"
+    },
+    {
+        "id": 2,
+        "name": "Aarav",
+        "role": "Designer"
+    },
+    {
+        "id": 3,
+        "name": "Riya",
+        "role": "Manager"
+    }
+]
